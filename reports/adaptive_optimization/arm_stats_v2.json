@@ -1,0 +1,290 @@
+{
+ "high|rewrite_default": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 8.010000000000002,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "high|tg5": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 2.1200000000000006,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "high|lns6_s1": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 131.18000000000004,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "high|lns10_eq08_s3": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 214.24999999999994,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "high|poolc_nb_s1": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 111.99999999999999,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "high|poolc_w2hub_s2": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 118.00999999999999,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "high|poolc_nb_s7": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 113.49000000000001,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "high|dp": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 117.3,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "high|chain_rw_lns6": {
+  "n": 22,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 131.41000000000003,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|rewrite_default": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 1.2000000000000004,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|tg5": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.36000000000000004,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|lns6_s1": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 1.7400000000000002,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|lns10_eq08_s3": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 1.1900000000000002,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|poolc_nb_s1": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 2.63,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|poolc_w2hub_s2": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 2.8900000000000006,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|poolc_nb_s7": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 2.5600000000000005,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|dp": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 2.6799999999999997,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "low|chain_rw_lns6": {
+  "n": 23,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 1.7300000000000002,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|rewrite_default": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 9.13,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|tg5": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 4.259999999999999,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|lns6_s1": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 81.19999999999997,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|lns10_eq08_s3": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 80.64,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|poolc_nb_s1": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 98.52000000000002,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|poolc_w2hub_s2": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 107.11999999999999,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|poolc_nb_s7": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 96.4,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|dp": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 76.10999999999999,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "mid|chain_rw_lns6": {
+  "n": 52,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 80.49,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|rewrite_default": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.06,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|tg5": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.0,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|lns6_s1": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.0,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|lns10_eq08_s3": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.0,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|poolc_nb_s1": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.0,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|poolc_w2hub_s2": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.0,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|poolc_nb_s7": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.0,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|dp": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.16999999999999998,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ },
+ "tiny_overhead|chain_rw_lns6": {
+  "n": 3,
+  "wins": 0,
+  "gain": 0,
+  "seconds": 0.0,
+  "gain_per_sec": 0.0,
+  "win_rate": 0.0
+ }
+}
