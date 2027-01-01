@@ -1,0 +1,515 @@
+{
+ "puzzles_file": "data/input/puzzles.csv",
+ "n_requested": 50,
+ "valid": 50,
+ "invalid_independent_check": [],
+ "failed_no_program": [],
+ "total_instructions": 8531,
+ "avg_instructions": 170.62,
+ "runtime_seconds": 381.7,
+ "per_puzzle": {
+  "scored_0001": 302,
+  "scored_0002": 322,
+  "scored_0003": 263,
+  "scored_0004": 262,
+  "scored_0005": 57,
+  "scored_0006": 155,
+  "scored_0007": 195,
+  "scored_0008": 134,
+  "scored_0009": 36,
+  "scored_0010": 211,
+  "scored_0011": 160,
+  "scored_0012": 206,
+  "scored_0013": 206,
+  "scored_0014": 31,
+  "scored_0015": 273,
+  "scored_0016": 198,
+  "scored_0017": 145,
+  "scored_0018": 147,
+  "scored_0019": 25,
+  "scored_0020": 313,
+  "scored_0021": 45,
+  "scored_0022": 134,
+  "scored_0023": 183,
+  "scored_0024": 32,
+  "scored_0025": 160,
+  "scored_0026": 205,
+  "scored_0027": 123,
+  "scored_0028": 176,
+  "scored_0029": 42,
+  "scored_0030": 241,
+  "scored_0031": 330,
+  "scored_0032": 126,
+  "scored_0033": 271,
+  "scored_0034": 196,
+  "scored_0035": 127,
+  "scored_0036": 302,
+  "scored_0037": 223,
+  "scored_0038": 163,
+  "scored_0039": 121,
+  "scored_0040": 200,
+  "scored_0041": 162,
+  "scored_0042": 189,
+  "scored_0043": 275,
+  "scored_0044": 83,
+  "scored_0045": 177,
+  "scored_0046": 35,
+  "scored_0047": 192,
+  "scored_0048": 166,
+  "scored_0049": 183,
+  "scored_0050": 28
+ },
+ "stages": {
+  "scored_0001": {
+   "poolc_notebook": 318,
+   "poolc_w2hub": 302,
+   "poolc_notebook_s7": 303,
+   "dp": 303,
+   "initial": 302,
+   "rewrite": 302,
+   "lns": 302
+  },
+  "scored_0002": {
+   "poolc_notebook": 330,
+   "poolc_w2hub": 322,
+   "poolc_notebook_s7": 348,
+   "dp": 578,
+   "initial": 322,
+   "rewrite": 322,
+   "lns": 322
+  },
+  "scored_0003": {
+   "poolc_notebook": 278,
+   "poolc_w2hub": 273,
+   "poolc_notebook_s7": 263,
+   "dp": 353,
+   "initial": 263,
+   "rewrite": 263,
+   "lns": 263
+  },
+  "scored_0004": {
+   "poolc_notebook": 262,
+   "poolc_w2hub": 274,
+   "poolc_notebook_s7": 290,
+   "dp": 323,
+   "initial": 262,
+   "rewrite": 262,
+   "lns": 262
+  },
+  "scored_0005": {
+   "poolc_notebook": 57,
+   "poolc_w2hub": 58,
+   "poolc_notebook_s7": 57,
+   "dp": 60,
+   "initial": 57,
+   "rewrite": 57,
+   "lns": 57
+  },
+  "scored_0006": {
+   "poolc_notebook": 160,
+   "poolc_w2hub": 166,
+   "poolc_notebook_s7": 161,
+   "dp": 179,
+   "initial": 160,
+   "rewrite": 159,
+   "lns": 155
+  },
+  "scored_0007": {
+   "poolc_notebook": 200,
+   "poolc_w2hub": 205,
+   "poolc_notebook_s7": 200,
+   "dp": 223,
+   "initial": 200,
+   "rewrite": 200,
+   "lns": 195
+  },
+  "scored_0008": {
+   "poolc_notebook": 144,
+   "poolc_w2hub": 143,
+   "poolc_notebook_s7": 144,
+   "dp": 152,
+   "initial": 143,
+   "rewrite": 138,
+   "lns": 134
+  },
+  "scored_0009": {
+   "poolc_notebook": 41,
+   "poolc_w2hub": 40,
+   "poolc_notebook_s7": 41,
+   "dp": 42,
+   "initial": 40,
+   "rewrite": 39,
+   "lns": 36
+  },
+  "scored_0010": {
+   "poolc_notebook": 220,
+   "poolc_w2hub": 233,
+   "poolc_notebook_s7": 228,
+   "dp": 247,
+   "initial": 220,
+   "rewrite": 220,
+   "lns": 211
+  },
+  "scored_0011": {
+   "poolc_notebook": 171,
+   "poolc_w2hub": 169,
+   "poolc_notebook_s7": 164,
+   "dp": 199,
+   "initial": 164,
+   "rewrite": 163,
+   "lns": 160
+  },
+  "scored_0012": {
+   "poolc_notebook": 213,
+   "poolc_w2hub": 226,
+   "poolc_notebook_s7": 213,
+   "dp": 224,
+   "initial": 213,
+   "rewrite": 213,
+   "lns": 206
+  },
+  "scored_0013": {
+   "poolc_notebook": 211,
+   "poolc_w2hub": 206,
+   "poolc_notebook_s7": 211,
+   "dp": 249,
+   "initial": 206,
+   "rewrite": 206,
+   "lns": 206
+  },
+  "scored_0014": {
+   "poolc_notebook": 32,
+   "poolc_w2hub": 32,
+   "poolc_notebook_s7": 32,
+   "dp": 32,
+   "initial": 32,
+   "rewrite": 32,
+   "lns": 31
+  },
+  "scored_0015": {
+   "poolc_notebook": 299,
+   "poolc_w2hub": 286,
+   "poolc_notebook_s7": 273,
+   "dp": 413,
+   "initial": 273,
+   "rewrite": 273,
+   "lns": 273
+  },
+  "scored_0016": {
+   "poolc_notebook": 200,
+   "poolc_w2hub": 204,
+   "poolc_notebook_s7": 199,
+   "dp": 257,
+   "initial": 199,
+   "rewrite": 199,
+   "lns": 198
+  },
+  "scored_0017": {
+   "poolc_notebook": 149,
+   "poolc_w2hub": 145,
+   "poolc_notebook_s7": 147,
+   "dp": 152,
+   "initial": 145,
+   "rewrite": 145,
+   "lns": 145
+  },
+  "scored_0018": {
+   "poolc_notebook": 149,
+   "poolc_w2hub": 153,
+   "poolc_notebook_s7": 149,
+   "dp": 154,
+   "initial": 149,
+   "rewrite": 149,
+   "lns": 147
+  },
+  "scored_0019": {
+   "poolc_notebook": 27,
+   "poolc_w2hub": 29,
+   "poolc_notebook_s7": 27,
+   "dp": 27,
+   "initial": 27,
+   "rewrite": 27,
+   "lns": 25
+  },
+  "scored_0020": {
+   "poolc_notebook": 329,
+   "poolc_w2hub": 313,
+   "poolc_notebook_s7": 327,
+   "dp": 460,
+   "initial": 313,
+   "rewrite": 313,
+   "lns": 313
+  },
+  "scored_0021": {
+   "poolc_notebook": 46,
+   "poolc_w2hub": 49,
+   "poolc_notebook_s7": 47,
+   "dp": 51,
+   "initial": 46,
+   "rewrite": 46,
+   "lns": 45
+  },
+  "scored_0022": {
+   "poolc_notebook": 138,
+   "poolc_w2hub": 141,
+   "poolc_notebook_s7": 140,
+   "dp": 143,
+   "initial": 138,
+   "rewrite": 138,
+   "lns": 134
+  },
+  "scored_0023": {
+   "poolc_notebook": 184,
+   "poolc_w2hub": 190,
+   "poolc_notebook_s7": 184,
+   "dp": 200,
+   "initial": 184,
+   "rewrite": 184,
+   "lns": 183
+  },
+  "scored_0024": {
+   "poolc_notebook": 33,
+   "poolc_w2hub": 32,
+   "poolc_notebook_s7": 32,
+   "dp": 34,
+   "initial": 32,
+   "rewrite": 32,
+   "lns": 32
+  },
+  "scored_0025": {
+   "poolc_notebook": 163,
+   "poolc_w2hub": 162,
+   "poolc_notebook_s7": 161,
+   "dp": 163,
+   "initial": 161,
+   "rewrite": 160,
+   "lns": 160
+  },
+  "scored_0026": {
+   "poolc_notebook": 229,
+   "poolc_w2hub": 223,
+   "poolc_notebook_s7": 222,
+   "dp": 282,
+   "initial": 222,
+   "rewrite": 207,
+   "lns": 205
+  },
+  "scored_0027": {
+   "poolc_notebook": 132,
+   "poolc_w2hub": 130,
+   "poolc_notebook_s7": 129,
+   "dp": 135,
+   "initial": 129,
+   "rewrite": 129,
+   "lns": 123
+  },
+  "scored_0028": {
+   "poolc_notebook": 180,
+   "poolc_w2hub": 185,
+   "poolc_notebook_s7": 180,
+   "dp": 196,
+   "initial": 180,
+   "rewrite": 179,
+   "lns": 176
+  },
+  "scored_0029": {
+   "poolc_notebook": 45,
+   "poolc_w2hub": 45,
+   "poolc_notebook_s7": 45,
+   "dp": 45,
+   "initial": 45,
+   "rewrite": 45,
+   "lns": 42
+  },
+  "scored_0030": {
+   "poolc_notebook": 247,
+   "poolc_w2hub": 241,
+   "poolc_notebook_s7": 242,
+   "dp": 267,
+   "initial": 241,
+   "rewrite": 241,
+   "lns": 241
+  },
+  "scored_0031": {
+   "poolc_notebook": 330,
+   "poolc_w2hub": 340,
+   "poolc_notebook_s7": 333,
+   "dp": 470,
+   "initial": 330,
+   "rewrite": 330,
+   "lns": 330
+  },
+  "scored_0032": {
+   "poolc_notebook": 127,
+   "poolc_w2hub": 130,
+   "poolc_notebook_s7": 131,
+   "dp": 134,
+   "initial": 127,
+   "rewrite": 127,
+   "lns": 126
+  },
+  "scored_0033": {
+   "poolc_notebook": 277,
+   "poolc_w2hub": 271,
+   "poolc_notebook_s7": 272,
+   "dp": 322,
+   "initial": 271,
+   "rewrite": 271,
+   "lns": 271
+  },
+  "scored_0034": {
+   "poolc_notebook": 204,
+   "poolc_w2hub": 198,
+   "poolc_notebook_s7": 197,
+   "dp": 225,
+   "initial": 197,
+   "rewrite": 197,
+   "lns": 196
+  },
+  "scored_0035": {
+   "poolc_notebook": 131,
+   "poolc_w2hub": 132,
+   "poolc_notebook_s7": 129,
+   "dp": 136,
+   "initial": 129,
+   "rewrite": 129,
+   "lns": 127
+  },
+  "scored_0036": {
+   "poolc_notebook": 302,
+   "poolc_w2hub": 304,
+   "poolc_notebook_s7": 308,
+   "dp": 431,
+   "initial": 302,
+   "rewrite": 302,
+   "lns": 302
+  },
+  "scored_0037": {
+   "poolc_notebook": 256,
+   "poolc_w2hub": 237,
+   "poolc_notebook_s7": 245,
+   "dp": 269,
+   "initial": 237,
+   "rewrite": 237,
+   "lns": 223
+  },
+  "scored_0038": {
+   "poolc_notebook": 163,
+   "poolc_w2hub": 167,
+   "poolc_notebook_s7": 165,
+   "dp": 173,
+   "initial": 163,
+   "rewrite": 163,
+   "lns": 163
+  },
+  "scored_0039": {
+   "poolc_notebook": 125,
+   "poolc_w2hub": 128,
+   "poolc_notebook_s7": 128,
+   "dp": 135,
+   "initial": 125,
+   "rewrite": 125,
+   "lns": 121
+  },
+  "scored_0040": {
+   "poolc_notebook": 209,
+   "poolc_w2hub": 220,
+   "poolc_notebook_s7": 215,
+   "dp": 255,
+   "initial": 209,
+   "rewrite": 209,
+   "lns": 200
+  },
+  "scored_0041": {
+   "poolc_notebook": 162,
+   "poolc_w2hub": 171,
+   "poolc_notebook_s7": 162,
+   "dp": 169,
+   "initial": 162,
+   "rewrite": 162,
+   "lns": 162
+  },
+  "scored_0042": {
+   "poolc_notebook": 190,
+   "poolc_w2hub": 204,
+   "poolc_notebook_s7": 197,
+   "dp": 239,
+   "initial": 190,
+   "rewrite": 190,
+   "lns": 189
+  },
+  "scored_0043": {
+   "poolc_notebook": 275,
+   "poolc_w2hub": 280,
+   "poolc_notebook_s7": 281,
+   "dp": 353,
+   "initial": 275,
+   "rewrite": 275,
+   "lns": 275
+  },
+  "scored_0044": {
+   "poolc_notebook": 87,
+   "poolc_w2hub": 87,
+   "poolc_notebook_s7": 88,
+   "dp": 88,
+   "initial": 87,
+   "rewrite": 87,
+   "lns": 83
+  },
+  "scored_0045": {
+   "poolc_notebook": 181,
+   "poolc_w2hub": 182,
+   "poolc_notebook_s7": 185,
+   "dp": 181,
+   "initial": 181,
+   "rewrite": 180,
+   "lns": 177
+  },
+  "scored_0046": {
+   "poolc_notebook": 35,
+   "poolc_w2hub": 38,
+   "poolc_notebook_s7": 37,
+   "dp": 38,
+   "initial": 35,
+   "rewrite": 35,
+   "lns": 35
+  },
+  "scored_0047": {
+   "poolc_notebook": 200,
+   "poolc_w2hub": 195,
+   "poolc_notebook_s7": 192,
+   "dp": 211,
+   "initial": 192,
+   "rewrite": 192,
+   "lns": 192
+  },
+  "scored_0048": {
+   "poolc_notebook": 169,
+   "poolc_w2hub": 168,
+   "poolc_notebook_s7": 167,
+   "dp": 197,
+   "initial": 167,
+   "rewrite": 166,
+   "lns": 166
+  },
+  "scored_0049": {
+   "poolc_notebook": 185,
+   "poolc_w2hub": 195,
+   "poolc_notebook_s7": 186,
+   "dp": 208,
+   "initial": 185,
+   "rewrite": 185,
+   "lns": 183
+  },
+  "scored_0050": {
+   "poolc_notebook": 31,
+   "poolc_w2hub": 29,
+   "poolc_notebook_s7": 29,
+   "dp": 31,
+   "initial": 29,
+   "rewrite": 29,
+   "lns": 28
+  }
+ },
+ "subset_csv": "reports/from_scratch_scored_50.csv"
+}
