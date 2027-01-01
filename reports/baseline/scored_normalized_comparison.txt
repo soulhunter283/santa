@@ -1,0 +1,21 @@
+PRACTICE (200 puzzles, from scratch, total instructions; lower is better)
+  original poolc only (notebook TEST params) : 36,287
+  original + rewrite                         : 36,204
+  original + rewrite + LNS (TEST budgets)    : 35,839
+  improved constructor only (best-of cand.)  : 35,092
+  improved + rewrite                         : 35,010
+  improved + rewrite + LNS (final pipeline)  : 34,708
+  lower-bound sum                            : 5,288 (final ratio 6.564x)
+
+SCORED normalized comparison on 10 puzzles (same puzzles, same metric):
+  scored_0001: poolc-from-scratch=318 portfolio=214 ratio=1.49 (6.3s)
+  scored_0101: poolc-from-scratch=139 portfolio=108 ratio=1.29 (1.1s)
+  scored_0201: poolc-from-scratch=178 portfolio=137 ratio=1.3 (2.1s)
+  scored_0301: poolc-from-scratch=4 portfolio=4 ratio=1.0 (0.0s)
+  scored_0401: poolc-from-scratch=34 portfolio=24 ratio=1.42 (0.0s)
+  scored_0501: poolc-from-scratch=157 portfolio=107 ratio=1.47 (1.5s)
+  scored_0601: poolc-from-scratch=133 portfolio=106 ratio=1.25 (1.0s)
+  scored_0701: poolc-from-scratch=31 portfolio=26 ratio=1.19 (0.0s)
+  scored_0801: poolc-from-scratch=115 portfolio=90 ratio=1.28 (0.6s)
+  scored_0901: poolc-from-scratch=19 portfolio=17 ratio=1.12 (0.0s)
+  totals: poolc=1128 portfolio=833 ratio=1.354

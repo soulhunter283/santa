@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+logs/*.log
+reports/practice_checkpoint*.jsonl
+reports/*checkpoint*.jsonl
+.venv/
+.pytest_cache/
+# Exploration scratch from the recovery phase (evidence copied to reports/baseline/)
+practice_test/

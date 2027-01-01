@@ -1,0 +1,5 @@
+# Runtime: standard library only (Python >= 3.9) + a C++17 compiler for
+# the vendored poolc/lns engines (built on demand into build/native/).
+# Optional: PyYAML is used for config files when available; a minimal
+# built-in parser covers config/*.yaml otherwise.
+# Optional (tests): pytest  (tests also run under plain `python -m unittest`)
