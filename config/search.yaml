@@ -1,0 +1,13 @@
+# Search budgets for the solver pipeline (mirrors SolverConfig defaults).
+# poolc candidate configs themselves live in pool_constructor.py presets:
+#   NOTEBOOK_FULL  W=0.6 JIT=0.5 PSKIP=0.3 W2=0   EA=0.6 EB=5.3 HUB=0   maxms=6000
+#   SWEEP_W2HUB    same + W2=1.0 HUB=1.0                          maxms=6000
+search:
+  workers: 2
+  use_dp: true
+  dp_timeout: 15.0
+  rewrite_timeout: 8.0
+  lns_seconds: 6.0
+  lns_deep: 1
+  lns_eq: 0.3
+  lns_seed: 1

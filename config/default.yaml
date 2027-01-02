@@ -1,0 +1,11 @@
+# Default paths (all overridable via CLI flags; see scripts/*.py --help)
+paths:
+  practice_puzzles: data/input/practice_puzzles.csv
+  scored_puzzles: data/input/puzzles.csv
+  portfolio: data/portfolio/scored_portfolio.json.gz
+  notebook: santa_and_its_elf.ipynb
+  native_build_dir: build/native
+  practice_submission: submissions/practice_submission.csv
+  scored_submission: submissions/submission.csv
+  reports_dir: reports
+  logs_dir: logs

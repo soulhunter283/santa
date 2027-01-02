@@ -1,0 +1,133 @@
+{
+ "subset": [
+  "practice_0001",
+  "practice_0021",
+  "practice_0041",
+  "practice_0061",
+  "practice_0081",
+  "practice_0101",
+  "practice_0121",
+  "practice_0141",
+  "practice_0161",
+  "practice_0181",
+  "practice_0002"
+ ],
+ "configs": {
+  "notebookTEST": {
+   "practice_0021": 123,
+   "practice_0001": 138,
+   "practice_0041": 170,
+   "practice_0081": 165,
+   "practice_0101": 149,
+   "practice_0061": 304,
+   "practice_0141": 150,
+   "practice_0121": 303,
+   "practice_0161": 286,
+   "practice_0002": 280,
+   "practice_0181": 302
+  },
+  "W2": {
+   "practice_0001": 138,
+   "practice_0021": 124,
+   "practice_0041": 173,
+   "practice_0081": 177,
+   "practice_0101": 150,
+   "practice_0061": 288,
+   "practice_0141": 151,
+   "practice_0121": 296,
+   "practice_0161": 278,
+   "practice_0002": 288,
+   "practice_0181": 305
+  },
+  "HUB": {
+   "practice_0001": 138,
+   "practice_0021": 123,
+   "practice_0041": 170,
+   "practice_0081": 165,
+   "practice_0101": 147,
+   "practice_0061": 304,
+   "practice_0141": 150,
+   "practice_0161": 286,
+   "practice_0121": 303,
+   "practice_0002": 280,
+   "practice_0181": 302
+  },
+  "W2+HUB": {
+   "practice_0021": 124,
+   "practice_0001": 138,
+   "practice_0041": 173,
+   "practice_0081": 172,
+   "practice_0101": 151,
+   "practice_0061": 288,
+   "practice_0141": 151,
+   "practice_0121": 296,
+   "practice_0161": 278,
+   "practice_0181": 305,
+   "practice_0002": 288
+  },
+  "defaults+": {
+   "practice_0021": 124,
+   "practice_0001": 141,
+   "practice_0041": 177,
+   "practice_0081": 176,
+   "practice_0101": 153,
+   "practice_0061": 304,
+   "practice_0141": 152,
+   "practice_0121": 298,
+   "practice_0161": 288,
+   "practice_0181": 309,
+   "practice_0002": 272
+  },
+  "EB3": {
+   "practice_0021": 123,
+   "practice_0001": 142,
+   "practice_0041": 178,
+   "practice_0081": 173,
+   "practice_0101": 151,
+   "practice_0061": 290,
+   "practice_0141": 150,
+   "practice_0121": 304,
+   "practice_0161": 295,
+   "practice_0002": 290,
+   "practice_0181": 295
+  },
+  "EB8": {
+   "practice_0001": 143,
+   "practice_0021": 124,
+   "practice_0041": 187,
+   "practice_0081": 182,
+   "practice_0061": 333,
+   "practice_0101": 153,
+   "practice_0141": 160,
+   "practice_0121": 312,
+   "practice_0161": 306,
+   "practice_0181": 316,
+   "practice_0002": 305
+  },
+  "JIT0": {
+   "practice_0001": 138,
+   "practice_0021": 124,
+   "practice_0041": 174,
+   "practice_0081": 171,
+   "practice_0061": 304,
+   "practice_0101": 148,
+   "practice_0141": 154,
+   "practice_0161": 294,
+   "practice_0121": 282,
+   "practice_0002": 280,
+   "practice_0181": 292
+  }
+ },
+ "scored_subset": [
+  "scored_0001",
+  "scored_0101",
+  "scored_0201",
+  "scored_0301",
+  "scored_0401",
+  "scored_0501",
+  "scored_0601",
+  "scored_0701",
+  "scored_0801",
+  "scored_0901"
+ ]
+}

@@ -1,0 +1,2101 @@
+{
+ "dataset": "practice_puzzles.csv (200 puzzles)",
+ "total_puzzles": 200,
+ "solved_valid": 200,
+ "failed": [],
+ "invalid_programs": [],
+ "total_instructions_score": 34708,
+ "avg_instructions_per_puzzle": 173.54,
+ "min_instructions": 1,
+ "max_instructions": 410,
+ "lower_bound_sum": 5288,
+ "overhead_over_lower_bound": 29420,
+ "ratio_to_lower_bound": 6.564,
+ "target_coverage": "5288/5288 (100.00%)",
+ "stage_totals": {
+  "poolc_notebook": 35723,
+  "poolc_w2hub": 36093,
+  "poolc_notebook_s7": 35805,
+  "dp": 43377,
+  "initial": 35092,
+  "rewrite": 35010,
+  "lns": 34708
+ },
+ "stage_seconds_total": {
+  "dp": 438.9,
+  "lns": 890.9,
+  "poolc_notebook": 466.9,
+  "poolc_notebook_s7": 462.3,
+  "poolc_w2hub": 496.3,
+  "rewrite": 331.8
+ },
+ "runtime_seconds": 1550.1,
+ "peak_rss": {
+  "self_mb": 20.9,
+  "max_child_mb": 70.6
+ },
+ "by_family": {
+  "multiplicative": {
+   "n": 40,
+   "score": 4387,
+   "lower_bound": 1161,
+   "avg": 109.67,
+   "overhead_over_lower_bound": 3226
+  },
+  "mixed": {
+   "n": 48,
+   "score": 10280,
+   "lower_bound": 1356,
+   "avg": 214.17,
+   "overhead_over_lower_bound": 8924
+  },
+  "shared": {
+   "n": 51,
+   "score": 7273,
+   "lower_bound": 1428,
+   "avg": 142.61,
+   "overhead_over_lower_bound": 5845
+  },
+  "independent": {
+   "n": 45,
+   "score": 12718,
+   "lower_bound": 1307,
+   "avg": 282.62,
+   "overhead_over_lower_bound": 11411
+  },
+  "tiny": {
+   "n": 16,
+   "score": 50,
+   "lower_bound": 36,
+   "avg": 3.12,
+   "overhead_over_lower_bound": 14
+  }
+ },
+ "by_design_tier": {
+  "hard": {
+   "n": 170,
+   "score": 34089,
+   "lower_bound": 5105,
+   "avg": 200.52,
+   "overhead_over_lower_bound": 28984
+  },
+  "medium": {
+   "n": 14,
+   "score": 569,
+   "lower_bound": 147,
+   "avg": 40.64,
+   "overhead_over_lower_bound": 422
+  },
+  "easy": {
+   "n": 16,
+   "score": 50,
+   "lower_bound": 36,
+   "avg": 3.12,
+   "overhead_over_lower_bound": 14
+  }
+ },
+ "per_puzzle_instructions": {
+  "practice_0001": 132,
+  "practice_0002": 280,
+  "practice_0003": 294,
+  "practice_0004": 114,
+  "practice_0005": 212,
+  "practice_0006": 27,
+  "practice_0007": 90,
+  "practice_0008": 255,
+  "practice_0009": 127,
+  "practice_0010": 126,
+  "practice_0011": 110,
+  "practice_0012": 251,
+  "practice_0013": 205,
+  "practice_0014": 127,
+  "practice_0015": 188,
+  "practice_0016": 221,
+  "practice_0017": 153,
+  "practice_0018": 408,
+  "practice_0019": 170,
+  "practice_0020": 98,
+  "practice_0021": 120,
+  "practice_0022": 128,
+  "practice_0023": 174,
+  "practice_0024": 27,
+  "practice_0025": 167,
+  "practice_0026": 139,
+  "practice_0027": 185,
+  "practice_0028": 233,
+  "practice_0029": 191,
+  "practice_0030": 122,
+  "practice_0031": 211,
+  "practice_0032": 125,
+  "practice_0033": 30,
+  "practice_0034": 355,
+  "practice_0035": 257,
+  "practice_0036": 121,
+  "practice_0037": 300,
+  "practice_0038": 35,
+  "practice_0039": 6,
+  "practice_0040": 182,
+  "practice_0041": 170,
+  "practice_0042": 159,
+  "practice_0043": 112,
+  "practice_0044": 202,
+  "practice_0045": 134,
+  "practice_0046": 294,
+  "practice_0047": 2,
+  "practice_0048": 106,
+  "practice_0049": 112,
+  "practice_0050": 3,
+  "practice_0051": 5,
+  "practice_0052": 196,
+  "practice_0053": 266,
+  "practice_0054": 396,
+  "practice_0055": 410,
+  "practice_0056": 4,
+  "practice_0057": 267,
+  "practice_0058": 274,
+  "practice_0059": 127,
+  "practice_0060": 254,
+  "practice_0061": 303,
+  "practice_0062": 340,
+  "practice_0063": 120,
+  "practice_0064": 248,
+  "practice_0065": 218,
+  "practice_0066": 97,
+  "practice_0067": 154,
+  "practice_0068": 181,
+  "practice_0069": 203,
+  "practice_0070": 282,
+  "practice_0071": 153,
+  "practice_0072": 5,
+  "practice_0073": 146,
+  "practice_0074": 196,
+  "practice_0075": 180,
+  "practice_0076": 393,
+  "practice_0077": 95,
+  "practice_0078": 284,
+  "practice_0079": 118,
+  "practice_0080": 106,
+  "practice_0081": 165,
+  "practice_0082": 225,
+  "practice_0083": 132,
+  "practice_0084": 147,
+  "practice_0085": 312,
+  "practice_0086": 139,
+  "practice_0087": 237,
+  "practice_0088": 202,
+  "practice_0089": 162,
+  "practice_0090": 141,
+  "practice_0091": 194,
+  "practice_0092": 155,
+  "practice_0093": 234,
+  "practice_0094": 126,
+  "practice_0095": 264,
+  "practice_0096": 203,
+  "practice_0097": 121,
+  "practice_0098": 1,
+  "practice_0099": 121,
+  "practice_0100": 377,
+  "practice_0101": 147,
+  "practice_0102": 328,
+  "practice_0103": 5,
+  "practice_0104": 225,
+  "practice_0105": 172,
+  "practice_0106": 165,
+  "practice_0107": 110,
+  "practice_0108": 97,
+  "practice_0109": 123,
+  "practice_0110": 244,
+  "practice_0111": 160,
+  "practice_0112": 108,
+  "practice_0113": 339,
+  "practice_0114": 45,
+  "practice_0115": 166,
+  "practice_0116": 59,
+  "practice_0117": 131,
+  "practice_0118": 35,
+  "practice_0119": 270,
+  "practice_0120": 143,
+  "practice_0121": 299,
+  "practice_0122": 338,
+  "practice_0123": 2,
+  "practice_0124": 218,
+  "practice_0125": 3,
+  "practice_0126": 141,
+  "practice_0127": 174,
+  "practice_0128": 2,
+  "practice_0129": 108,
+  "practice_0130": 98,
+  "practice_0131": 205,
+  "practice_0132": 165,
+  "practice_0133": 159,
+  "practice_0134": 197,
+  "practice_0135": 395,
+  "practice_0136": 45,
+  "practice_0137": 91,
+  "practice_0138": 392,
+  "practice_0139": 193,
+  "practice_0140": 1,
+  "practice_0141": 148,
+  "practice_0142": 280,
+  "practice_0143": 146,
+  "practice_0144": 104,
+  "practice_0145": 180,
+  "practice_0146": 34,
+  "practice_0147": 172,
+  "practice_0148": 152,
+  "practice_0149": 176,
+  "practice_0150": 189,
+  "practice_0151": 357,
+  "practice_0152": 150,
+  "practice_0153": 131,
+  "practice_0154": 385,
+  "practice_0155": 144,
+  "practice_0156": 90,
+  "practice_0157": 122,
+  "practice_0158": 208,
+  "practice_0159": 27,
+  "practice_0160": 167,
+  "practice_0161": 278,
+  "practice_0162": 292,
+  "practice_0163": 260,
+  "practice_0164": 257,
+  "practice_0165": 217,
+  "practice_0166": 38,
+  "practice_0167": 320,
+  "practice_0168": 108,
+  "practice_0169": 3,
+  "practice_0170": 25,
+  "practice_0171": 290,
+  "practice_0172": 2,
+  "practice_0173": 138,
+  "practice_0174": 2,
+  "practice_0175": 4,
+  "practice_0176": 352,
+  "practice_0177": 163,
+  "practice_0178": 82,
+  "practice_0179": 367,
+  "practice_0180": 132,
+  "practice_0181": 294,
+  "practice_0182": 197,
+  "practice_0183": 288,
+  "practice_0184": 254,
+  "practice_0185": 157,
+  "practice_0186": 108,
+  "practice_0187": 197,
+  "practice_0188": 212,
+  "practice_0189": 165,
+  "practice_0190": 330,
+  "practice_0191": 347,
+  "practice_0192": 105,
+  "practice_0193": 119,
+  "practice_0194": 226,
+  "practice_0195": 273,
+  "practice_0196": 119,
+  "practice_0197": 189,
+  "practice_0198": 34,
+  "practice_0199": 314,
+  "practice_0200": 121
+ },
+ "per_puzzle_stages": {
+  "practice_0001": {
+   "poolc_notebook": 138,
+   "poolc_w2hub": 139,
+   "poolc_notebook_s7": 135,
+   "dp": 143,
+   "initial": 135,
+   "rewrite": 135,
+   "lns": 132
+  },
+  "practice_0002": {
+   "poolc_notebook": 280,
+   "poolc_w2hub": 295,
+   "poolc_notebook_s7": 285,
+   "dp": 305,
+   "initial": 280,
+   "rewrite": 280,
+   "lns": 280
+  },
+  "practice_0003": {
+   "poolc_notebook": 294,
+   "poolc_w2hub": 298,
+   "poolc_notebook_s7": 300,
+   "dp": 314,
+   "initial": 294,
+   "rewrite": 294,
+   "lns": 294
+  },
+  "practice_0004": {
+   "poolc_notebook": 118,
+   "poolc_w2hub": 121,
+   "poolc_notebook_s7": 117,
+   "dp": 117,
+   "initial": 117,
+   "rewrite": 117,
+   "lns": 114
+  },
+  "practice_0005": {
+   "poolc_notebook": 218,
+   "poolc_w2hub": 231,
+   "poolc_notebook_s7": 233,
+   "dp": 251,
+   "initial": 218,
+   "rewrite": 218,
+   "lns": 212
+  },
+  "practice_0006": {
+   "poolc_notebook": 31,
+   "poolc_w2hub": 32,
+   "poolc_notebook_s7": 28,
+   "dp": 32,
+   "initial": 28,
+   "rewrite": 28,
+   "lns": 27
+  },
+  "practice_0007": {
+   "poolc_notebook": 90,
+   "poolc_w2hub": 92,
+   "poolc_notebook_s7": 90,
+   "dp": 95,
+   "initial": 90,
+   "rewrite": 90,
+   "lns": 90
+  },
+  "practice_0008": {
+   "poolc_notebook": 255,
+   "poolc_w2hub": 265,
+   "poolc_notebook_s7": 269,
+   "dp": 298,
+   "initial": 255,
+   "rewrite": 255,
+   "lns": 255
+  },
+  "practice_0009": {
+   "poolc_notebook": 129,
+   "poolc_w2hub": 131,
+   "poolc_notebook_s7": 129,
+   "dp": 136,
+   "initial": 129,
+   "rewrite": 128,
+   "lns": 127
+  },
+  "practice_0010": {
+   "poolc_notebook": 131,
+   "poolc_w2hub": 131,
+   "poolc_notebook_s7": 128,
+   "dp": 133,
+   "initial": 128,
+   "rewrite": 128,
+   "lns": 126
+  },
+  "practice_0011": {
+   "poolc_notebook": 114,
+   "poolc_w2hub": 114,
+   "poolc_notebook_s7": 113,
+   "dp": 118,
+   "initial": 113,
+   "rewrite": 112,
+   "lns": 110
+  },
+  "practice_0012": {
+   "poolc_notebook": 258,
+   "poolc_w2hub": 252,
+   "poolc_notebook_s7": 262,
+   "dp": 296,
+   "initial": 252,
+   "rewrite": 251,
+   "lns": 251
+  },
+  "practice_0013": {
+   "poolc_notebook": 228,
+   "poolc_w2hub": 213,
+   "poolc_notebook_s7": 206,
+   "dp": 253,
+   "initial": 206,
+   "rewrite": 206,
+   "lns": 205
+  },
+  "practice_0014": {
+   "poolc_notebook": 130,
+   "poolc_w2hub": 129,
+   "poolc_notebook_s7": 129,
+   "dp": 132,
+   "initial": 129,
+   "rewrite": 129,
+   "lns": 127
+  },
+  "practice_0015": {
+   "poolc_notebook": 194,
+   "poolc_w2hub": 202,
+   "poolc_notebook_s7": 194,
+   "dp": 248,
+   "initial": 194,
+   "rewrite": 191,
+   "lns": 188
+  },
+  "practice_0016": {
+   "poolc_notebook": 221,
+   "poolc_w2hub": 240,
+   "poolc_notebook_s7": 243,
+   "dp": 237,
+   "initial": 221,
+   "rewrite": 221,
+   "lns": 221
+  },
+  "practice_0017": {
+   "poolc_notebook": 157,
+   "poolc_w2hub": 163,
+   "poolc_notebook_s7": 161,
+   "dp": 162,
+   "initial": 157,
+   "rewrite": 157,
+   "lns": 153
+  },
+  "practice_0018": {
+   "poolc_notebook": 429,
+   "poolc_w2hub": 408,
+   "poolc_notebook_s7": 439,
+   "dp": 775,
+   "initial": 408,
+   "rewrite": 408,
+   "lns": 408
+  },
+  "practice_0019": {
+   "poolc_notebook": 186,
+   "poolc_w2hub": 196,
+   "poolc_notebook_s7": 180,
+   "dp": 190,
+   "initial": 180,
+   "rewrite": 173,
+   "lns": 170
+  },
+  "practice_0020": {
+   "poolc_notebook": 101,
+   "poolc_w2hub": 98,
+   "poolc_notebook_s7": 98,
+   "dp": 105,
+   "initial": 98,
+   "rewrite": 98,
+   "lns": 98
+  },
+  "practice_0021": {
+   "poolc_notebook": 123,
+   "poolc_w2hub": 124,
+   "poolc_notebook_s7": 123,
+   "dp": 128,
+   "initial": 123,
+   "rewrite": 123,
+   "lns": 120
+  },
+  "practice_0022": {
+   "poolc_notebook": 130,
+   "poolc_w2hub": 130,
+   "poolc_notebook_s7": 130,
+   "dp": 135,
+   "initial": 130,
+   "rewrite": 130,
+   "lns": 128
+  },
+  "practice_0023": {
+   "poolc_notebook": 178,
+   "poolc_w2hub": 183,
+   "poolc_notebook_s7": 174,
+   "dp": 191,
+   "initial": 174,
+   "rewrite": 174,
+   "lns": 174
+  },
+  "practice_0024": {
+   "poolc_notebook": 29,
+   "poolc_w2hub": 35,
+   "poolc_notebook_s7": 30,
+   "dp": 30,
+   "initial": 29,
+   "rewrite": 29,
+   "lns": 27
+  },
+  "practice_0025": {
+   "poolc_notebook": 168,
+   "poolc_w2hub": 168,
+   "poolc_notebook_s7": 171,
+   "dp": 179,
+   "initial": 168,
+   "rewrite": 168,
+   "lns": 167
+  },
+  "practice_0026": {
+   "poolc_notebook": 140,
+   "poolc_w2hub": 142,
+   "poolc_notebook_s7": 143,
+   "dp": 145,
+   "initial": 140,
+   "rewrite": 140,
+   "lns": 139
+  },
+  "practice_0027": {
+   "poolc_notebook": 198,
+   "poolc_w2hub": 193,
+   "poolc_notebook_s7": 188,
+   "dp": 215,
+   "initial": 188,
+   "rewrite": 186,
+   "lns": 185
+  },
+  "practice_0028": {
+   "poolc_notebook": 251,
+   "poolc_w2hub": 249,
+   "poolc_notebook_s7": 233,
+   "dp": 256,
+   "initial": 233,
+   "rewrite": 233,
+   "lns": 233
+  },
+  "practice_0029": {
+   "poolc_notebook": 202,
+   "poolc_w2hub": 198,
+   "poolc_notebook_s7": 197,
+   "dp": 193,
+   "initial": 193,
+   "rewrite": 193,
+   "lns": 191
+  },
+  "practice_0030": {
+   "poolc_notebook": 123,
+   "poolc_w2hub": 125,
+   "poolc_notebook_s7": 125,
+   "dp": 129,
+   "initial": 123,
+   "rewrite": 123,
+   "lns": 122
+  },
+  "practice_0031": {
+   "poolc_notebook": 219,
+   "poolc_w2hub": 228,
+   "poolc_notebook_s7": 236,
+   "dp": 244,
+   "initial": 219,
+   "rewrite": 212,
+   "lns": 211
+  },
+  "practice_0032": {
+   "poolc_notebook": 127,
+   "poolc_w2hub": 127,
+   "poolc_notebook_s7": 128,
+   "dp": 133,
+   "initial": 127,
+   "rewrite": 127,
+   "lns": 125
+  },
+  "practice_0033": {
+   "poolc_notebook": 31,
+   "poolc_w2hub": 34,
+   "poolc_notebook_s7": 32,
+   "dp": 34,
+   "initial": 31,
+   "rewrite": 31,
+   "lns": 30
+  },
+  "practice_0034": {
+   "poolc_notebook": 355,
+   "poolc_w2hub": 368,
+   "poolc_notebook_s7": 356,
+   "dp": 462,
+   "initial": 355,
+   "rewrite": 355,
+   "lns": 355
+  },
+  "practice_0035": {
+   "poolc_notebook": 281,
+   "poolc_w2hub": 273,
+   "poolc_notebook_s7": 257,
+   "dp": 334,
+   "initial": 257,
+   "rewrite": 257,
+   "lns": 257
+  },
+  "practice_0036": {
+   "poolc_notebook": 122,
+   "poolc_w2hub": 124,
+   "poolc_notebook_s7": 122,
+   "dp": 122,
+   "initial": 122,
+   "rewrite": 122,
+   "lns": 121
+  },
+  "practice_0037": {
+   "poolc_notebook": 312,
+   "poolc_w2hub": 315,
+   "poolc_notebook_s7": 300,
+   "dp": 372,
+   "initial": 300,
+   "rewrite": 300,
+   "lns": 300
+  },
+  "practice_0038": {
+   "poolc_notebook": 35,
+   "poolc_w2hub": 39,
+   "poolc_notebook_s7": 36,
+   "dp": 37,
+   "initial": 35,
+   "rewrite": 35,
+   "lns": 35
+  },
+  "practice_0039": {
+   "poolc_notebook": 6,
+   "poolc_w2hub": 6,
+   "poolc_notebook_s7": 6,
+   "dp": 7,
+   "initial": 6,
+   "rewrite": 6,
+   "lns": 6
+  },
+  "practice_0040": {
+   "poolc_notebook": 182,
+   "poolc_w2hub": 187,
+   "poolc_notebook_s7": 191,
+   "dp": 183,
+   "initial": 182,
+   "rewrite": 182,
+   "lns": 182
+  },
+  "practice_0041": {
+   "poolc_notebook": 170,
+   "poolc_w2hub": 174,
+   "poolc_notebook_s7": 173,
+   "dp": 200,
+   "initial": 170,
+   "rewrite": 170,
+   "lns": 170
+  },
+  "practice_0042": {
+   "poolc_notebook": 168,
+   "poolc_w2hub": 173,
+   "poolc_notebook_s7": 171,
+   "dp": 162,
+   "initial": 162,
+   "rewrite": 161,
+   "lns": 159
+  },
+  "practice_0043": {
+   "poolc_notebook": 119,
+   "poolc_w2hub": 119,
+   "poolc_notebook_s7": 117,
+   "dp": 121,
+   "initial": 117,
+   "rewrite": 116,
+   "lns": 112
+  },
+  "practice_0044": {
+   "poolc_notebook": 214,
+   "poolc_w2hub": 225,
+   "poolc_notebook_s7": 210,
+   "dp": 208,
+   "initial": 208,
+   "rewrite": 208,
+   "lns": 202
+  },
+  "practice_0045": {
+   "poolc_notebook": 135,
+   "poolc_w2hub": 135,
+   "poolc_notebook_s7": 136,
+   "dp": 136,
+   "initial": 135,
+   "rewrite": 135,
+   "lns": 134
+  },
+  "practice_0046": {
+   "poolc_notebook": 294,
+   "poolc_w2hub": 303,
+   "poolc_notebook_s7": 302,
+   "dp": 441,
+   "initial": 294,
+   "rewrite": 294,
+   "lns": 294
+  },
+  "practice_0047": {
+   "poolc_notebook": 2,
+   "poolc_w2hub": 2,
+   "poolc_notebook_s7": 2,
+   "dp": 2,
+   "initial": 2,
+   "rewrite": 2,
+   "lns": 2
+  },
+  "practice_0048": {
+   "poolc_notebook": 107,
+   "poolc_w2hub": 108,
+   "poolc_notebook_s7": 106,
+   "dp": 110,
+   "initial": 106,
+   "rewrite": 106,
+   "lns": 106
+  },
+  "practice_0049": {
+   "poolc_notebook": 116,
+   "poolc_w2hub": 117,
+   "poolc_notebook_s7": 118,
+   "dp": 120,
+   "initial": 116,
+   "rewrite": 114,
+   "lns": 112
+  },
+  "practice_0050": {
+   "poolc_notebook": 3,
+   "poolc_w2hub": 3,
+   "poolc_notebook_s7": 3,
+   "dp": 3,
+   "initial": 3,
+   "rewrite": 3,
+   "lns": 3
+  },
+  "practice_0051": {
+   "poolc_notebook": 5,
+   "poolc_w2hub": 5,
+   "poolc_notebook_s7": 5,
+   "dp": 5,
+   "initial": 5,
+   "rewrite": 5,
+   "lns": 5
+  },
+  "practice_0052": {
+   "poolc_notebook": 210,
+   "poolc_w2hub": 216,
+   "poolc_notebook_s7": 197,
+   "dp": 219,
+   "initial": 197,
+   "rewrite": 196,
+   "lns": 196
+  },
+  "practice_0053": {
+   "poolc_notebook": 281,
+   "poolc_w2hub": 266,
+   "poolc_notebook_s7": 273,
+   "dp": 394,
+   "initial": 266,
+   "rewrite": 266,
+   "lns": 266
+  },
+  "practice_0054": {
+   "poolc_notebook": 396,
+   "poolc_w2hub": 426,
+   "poolc_notebook_s7": 397,
+   "dp": 640,
+   "initial": 396,
+   "rewrite": 396,
+   "lns": 396
+  },
+  "practice_0055": {
+   "poolc_notebook": 432,
+   "poolc_w2hub": 410,
+   "poolc_notebook_s7": 446,
+   "dp": 491,
+   "initial": 410,
+   "rewrite": 410,
+   "lns": 410
+  },
+  "practice_0056": {
+   "poolc_notebook": 4,
+   "poolc_w2hub": 4,
+   "poolc_notebook_s7": 4,
+   "dp": 4,
+   "initial": 4,
+   "rewrite": 4,
+   "lns": 4
+  },
+  "practice_0057": {
+   "poolc_notebook": 267,
+   "poolc_w2hub": 278,
+   "poolc_notebook_s7": 268,
+   "dp": 320,
+   "initial": 267,
+   "rewrite": 267,
+   "lns": 267
+  },
+  "practice_0058": {
+   "poolc_notebook": 274,
+   "poolc_w2hub": 283,
+   "poolc_notebook_s7": 288,
+   "dp": 354,
+   "initial": 274,
+   "rewrite": 274,
+   "lns": 274
+  },
+  "practice_0059": {
+   "poolc_notebook": 131,
+   "poolc_w2hub": 135,
+   "poolc_notebook_s7": 135,
+   "dp": 136,
+   "initial": 131,
+   "rewrite": 131,
+   "lns": 127
+  },
+  "practice_0060": {
+   "poolc_notebook": 259,
+   "poolc_w2hub": 273,
+   "poolc_notebook_s7": 254,
+   "dp": 280,
+   "initial": 254,
+   "rewrite": 254,
+   "lns": 254
+  },
+  "practice_0061": {
+   "poolc_notebook": 304,
+   "poolc_w2hub": 303,
+   "poolc_notebook_s7": 305,
+   "dp": 353,
+   "initial": 303,
+   "rewrite": 303,
+   "lns": 303
+  },
+  "practice_0062": {
+   "poolc_notebook": 366,
+   "poolc_w2hub": 364,
+   "poolc_notebook_s7": 340,
+   "dp": 578,
+   "initial": 340,
+   "rewrite": 340,
+   "lns": 340
+  },
+  "practice_0063": {
+   "poolc_notebook": 123,
+   "poolc_w2hub": 125,
+   "poolc_notebook_s7": 124,
+   "dp": 133,
+   "initial": 123,
+   "rewrite": 123,
+   "lns": 120
+  },
+  "practice_0064": {
+   "poolc_notebook": 248,
+   "poolc_w2hub": 252,
+   "poolc_notebook_s7": 265,
+   "dp": 340,
+   "initial": 248,
+   "rewrite": 248,
+   "lns": 248
+  },
+  "practice_0065": {
+   "poolc_notebook": 238,
+   "poolc_w2hub": 249,
+   "poolc_notebook_s7": 229,
+   "dp": 285,
+   "initial": 229,
+   "rewrite": 218,
+   "lns": 218
+  },
+  "practice_0066": {
+   "poolc_notebook": 99,
+   "poolc_w2hub": 99,
+   "poolc_notebook_s7": 99,
+   "dp": 104,
+   "initial": 99,
+   "rewrite": 98,
+   "lns": 97
+  },
+  "practice_0067": {
+   "poolc_notebook": 160,
+   "poolc_w2hub": 164,
+   "poolc_notebook_s7": 164,
+   "dp": 169,
+   "initial": 160,
+   "rewrite": 159,
+   "lns": 154
+  },
+  "practice_0068": {
+   "poolc_notebook": 190,
+   "poolc_w2hub": 181,
+   "poolc_notebook_s7": 187,
+   "dp": 212,
+   "initial": 181,
+   "rewrite": 181,
+   "lns": 181
+  },
+  "practice_0069": {
+   "poolc_notebook": 203,
+   "poolc_w2hub": 216,
+   "poolc_notebook_s7": 204,
+   "dp": 250,
+   "initial": 203,
+   "rewrite": 203,
+   "lns": 203
+  },
+  "practice_0070": {
+   "poolc_notebook": 292,
+   "poolc_w2hub": 282,
+   "poolc_notebook_s7": 290,
+   "dp": 376,
+   "initial": 282,
+   "rewrite": 282,
+   "lns": 282
+  },
+  "practice_0071": {
+   "poolc_notebook": 161,
+   "poolc_w2hub": 166,
+   "poolc_notebook_s7": 158,
+   "dp": 166,
+   "initial": 158,
+   "rewrite": 158,
+   "lns": 153
+  },
+  "practice_0072": {
+   "poolc_notebook": 5,
+   "poolc_w2hub": 5,
+   "poolc_notebook_s7": 5,
+   "dp": 5,
+   "initial": 5,
+   "rewrite": 5,
+   "lns": 5
+  },
+  "practice_0073": {
+   "poolc_notebook": 149,
+   "poolc_w2hub": 149,
+   "poolc_notebook_s7": 149,
+   "dp": 151,
+   "initial": 149,
+   "rewrite": 149,
+   "lns": 146
+  },
+  "practice_0074": {
+   "poolc_notebook": 203,
+   "poolc_w2hub": 201,
+   "poolc_notebook_s7": 207,
+   "dp": 265,
+   "initial": 201,
+   "rewrite": 198,
+   "lns": 196
+  },
+  "practice_0075": {
+   "poolc_notebook": 184,
+   "poolc_w2hub": 182,
+   "poolc_notebook_s7": 189,
+   "dp": 196,
+   "initial": 182,
+   "rewrite": 182,
+   "lns": 180
+  },
+  "practice_0076": {
+   "poolc_notebook": 394,
+   "poolc_w2hub": 393,
+   "poolc_notebook_s7": 406,
+   "dp": 724,
+   "initial": 393,
+   "rewrite": 393,
+   "lns": 393
+  },
+  "practice_0077": {
+   "poolc_notebook": 99,
+   "poolc_w2hub": 101,
+   "poolc_notebook_s7": 98,
+   "dp": 103,
+   "initial": 98,
+   "rewrite": 97,
+   "lns": 95
+  },
+  "practice_0078": {
+   "poolc_notebook": 297,
+   "poolc_w2hub": 284,
+   "poolc_notebook_s7": 291,
+   "dp": 315,
+   "initial": 284,
+   "rewrite": 284,
+   "lns": 284
+  },
+  "practice_0079": {
+   "poolc_notebook": 121,
+   "poolc_w2hub": 124,
+   "poolc_notebook_s7": 120,
+   "dp": 126,
+   "initial": 120,
+   "rewrite": 119,
+   "lns": 118
+  },
+  "practice_0080": {
+   "poolc_notebook": 107,
+   "poolc_w2hub": 106,
+   "poolc_notebook_s7": 107,
+   "dp": 110,
+   "initial": 106,
+   "rewrite": 106,
+   "lns": 106
+  },
+  "practice_0081": {
+   "poolc_notebook": 165,
+   "poolc_w2hub": 173,
+   "poolc_notebook_s7": 175,
+   "dp": 217,
+   "initial": 165,
+   "rewrite": 165,
+   "lns": 165
+  },
+  "practice_0082": {
+   "poolc_notebook": 243,
+   "poolc_w2hub": 233,
+   "poolc_notebook_s7": 225,
+   "dp": 236,
+   "initial": 225,
+   "rewrite": 225,
+   "lns": 225
+  },
+  "practice_0083": {
+   "poolc_notebook": 139,
+   "poolc_w2hub": 139,
+   "poolc_notebook_s7": 138,
+   "dp": 143,
+   "initial": 138,
+   "rewrite": 137,
+   "lns": 132
+  },
+  "practice_0084": {
+   "poolc_notebook": 159,
+   "poolc_w2hub": 164,
+   "poolc_notebook_s7": 161,
+   "dp": 169,
+   "initial": 159,
+   "rewrite": 156,
+   "lns": 147
+  },
+  "practice_0085": {
+   "poolc_notebook": 315,
+   "poolc_w2hub": 312,
+   "poolc_notebook_s7": 323,
+   "dp": 413,
+   "initial": 312,
+   "rewrite": 312,
+   "lns": 312
+  },
+  "practice_0086": {
+   "poolc_notebook": 147,
+   "poolc_w2hub": 144,
+   "poolc_notebook_s7": 142,
+   "dp": 148,
+   "initial": 142,
+   "rewrite": 141,
+   "lns": 139
+  },
+  "practice_0087": {
+   "poolc_notebook": 243,
+   "poolc_w2hub": 249,
+   "poolc_notebook_s7": 237,
+   "dp": 281,
+   "initial": 237,
+   "rewrite": 237,
+   "lns": 237
+  },
+  "practice_0088": {
+   "poolc_notebook": 205,
+   "poolc_w2hub": 211,
+   "poolc_notebook_s7": 209,
+   "dp": 277,
+   "initial": 205,
+   "rewrite": 204,
+   "lns": 202
+  },
+  "practice_0089": {
+   "poolc_notebook": 167,
+   "poolc_w2hub": 170,
+   "poolc_notebook_s7": 167,
+   "dp": 172,
+   "initial": 167,
+   "rewrite": 166,
+   "lns": 162
+  },
+  "practice_0090": {
+   "poolc_notebook": 147,
+   "poolc_w2hub": 147,
+   "poolc_notebook_s7": 147,
+   "dp": 148,
+   "initial": 147,
+   "rewrite": 147,
+   "lns": 141
+  },
+  "practice_0091": {
+   "poolc_notebook": 202,
+   "poolc_w2hub": 213,
+   "poolc_notebook_s7": 218,
+   "dp": 242,
+   "initial": 202,
+   "rewrite": 200,
+   "lns": 194
+  },
+  "practice_0092": {
+   "poolc_notebook": 164,
+   "poolc_w2hub": 157,
+   "poolc_notebook_s7": 166,
+   "dp": 187,
+   "initial": 157,
+   "rewrite": 157,
+   "lns": 155
+  },
+  "practice_0093": {
+   "poolc_notebook": 248,
+   "poolc_w2hub": 237,
+   "poolc_notebook_s7": 234,
+   "dp": 296,
+   "initial": 234,
+   "rewrite": 234,
+   "lns": 234
+  },
+  "practice_0094": {
+   "poolc_notebook": 128,
+   "poolc_w2hub": 129,
+   "poolc_notebook_s7": 128,
+   "dp": 134,
+   "initial": 128,
+   "rewrite": 128,
+   "lns": 126
+  },
+  "practice_0095": {
+   "poolc_notebook": 265,
+   "poolc_w2hub": 277,
+   "poolc_notebook_s7": 264,
+   "dp": 274,
+   "initial": 264,
+   "rewrite": 264,
+   "lns": 264
+  },
+  "practice_0096": {
+   "poolc_notebook": 210,
+   "poolc_w2hub": 204,
+   "poolc_notebook_s7": 219,
+   "dp": 234,
+   "initial": 204,
+   "rewrite": 204,
+   "lns": 203
+  },
+  "practice_0097": {
+   "poolc_notebook": 126,
+   "poolc_w2hub": 126,
+   "poolc_notebook_s7": 123,
+   "dp": 127,
+   "initial": 123,
+   "rewrite": 123,
+   "lns": 121
+  },
+  "practice_0098": {
+   "poolc_notebook": 1,
+   "poolc_w2hub": 1,
+   "poolc_notebook_s7": 1,
+   "dp": 1,
+   "initial": 1,
+   "rewrite": 1,
+   "lns": 1
+  },
+  "practice_0099": {
+   "poolc_notebook": 123,
+   "poolc_w2hub": 126,
+   "poolc_notebook_s7": 124,
+   "dp": 127,
+   "initial": 123,
+   "rewrite": 123,
+   "lns": 121
+  },
+  "practice_0100": {
+   "poolc_notebook": 381,
+   "poolc_w2hub": 399,
+   "poolc_notebook_s7": 377,
+   "dp": 509,
+   "initial": 377,
+   "rewrite": 377,
+   "lns": 377
+  },
+  "practice_0101": {
+   "poolc_notebook": 149,
+   "poolc_w2hub": 151,
+   "poolc_notebook_s7": 151,
+   "dp": 153,
+   "initial": 149,
+   "rewrite": 149,
+   "lns": 147
+  },
+  "practice_0102": {
+   "poolc_notebook": 328,
+   "poolc_w2hub": 353,
+   "poolc_notebook_s7": 330,
+   "dp": 634,
+   "initial": 328,
+   "rewrite": 328,
+   "lns": 328
+  },
+  "practice_0103": {
+   "poolc_notebook": 5,
+   "poolc_w2hub": 5,
+   "poolc_notebook_s7": 5,
+   "dp": 5,
+   "initial": 5,
+   "rewrite": 5,
+   "lns": 5
+  },
+  "practice_0104": {
+   "poolc_notebook": 225,
+   "poolc_w2hub": 235,
+   "poolc_notebook_s7": 232,
+   "dp": 252,
+   "initial": 225,
+   "rewrite": 225,
+   "lns": 225
+  },
+  "practice_0105": {
+   "poolc_notebook": 173,
+   "poolc_w2hub": 177,
+   "poolc_notebook_s7": 179,
+   "dp": 185,
+   "initial": 173,
+   "rewrite": 173,
+   "lns": 172
+  },
+  "practice_0106": {
+   "poolc_notebook": 168,
+   "poolc_w2hub": 170,
+   "poolc_notebook_s7": 166,
+   "dp": 179,
+   "initial": 166,
+   "rewrite": 166,
+   "lns": 165
+  },
+  "practice_0107": {
+   "poolc_notebook": 112,
+   "poolc_w2hub": 118,
+   "poolc_notebook_s7": 115,
+   "dp": 122,
+   "initial": 112,
+   "rewrite": 112,
+   "lns": 110
+  },
+  "practice_0108": {
+   "poolc_notebook": 103,
+   "poolc_w2hub": 102,
+   "poolc_notebook_s7": 102,
+   "dp": 110,
+   "initial": 102,
+   "rewrite": 102,
+   "lns": 97
+  },
+  "practice_0109": {
+   "poolc_notebook": 132,
+   "poolc_w2hub": 128,
+   "poolc_notebook_s7": 130,
+   "dp": 133,
+   "initial": 128,
+   "rewrite": 127,
+   "lns": 123
+  },
+  "practice_0110": {
+   "poolc_notebook": 279,
+   "poolc_w2hub": 264,
+   "poolc_notebook_s7": 277,
+   "dp": 396,
+   "initial": 264,
+   "rewrite": 264,
+   "lns": 244
+  },
+  "practice_0111": {
+   "poolc_notebook": 162,
+   "poolc_w2hub": 166,
+   "poolc_notebook_s7": 164,
+   "dp": 161,
+   "initial": 161,
+   "rewrite": 160,
+   "lns": 160
+  },
+  "practice_0112": {
+   "poolc_notebook": 111,
+   "poolc_w2hub": 113,
+   "poolc_notebook_s7": 108,
+   "dp": 114,
+   "initial": 108,
+   "rewrite": 108,
+   "lns": 108
+  },
+  "practice_0113": {
+   "poolc_notebook": 339,
+   "poolc_w2hub": 356,
+   "poolc_notebook_s7": 346,
+   "dp": 622,
+   "initial": 339,
+   "rewrite": 339,
+   "lns": 339
+  },
+  "practice_0114": {
+   "poolc_notebook": 46,
+   "poolc_w2hub": 48,
+   "poolc_notebook_s7": 46,
+   "dp": 48,
+   "initial": 46,
+   "rewrite": 46,
+   "lns": 45
+  },
+  "practice_0115": {
+   "poolc_notebook": 174,
+   "poolc_w2hub": 170,
+   "poolc_notebook_s7": 169,
+   "dp": 192,
+   "initial": 169,
+   "rewrite": 169,
+   "lns": 166
+  },
+  "practice_0116": {
+   "poolc_notebook": 62,
+   "poolc_w2hub": 62,
+   "poolc_notebook_s7": 59,
+   "dp": 64,
+   "initial": 59,
+   "rewrite": 59,
+   "lns": 59
+  },
+  "practice_0117": {
+   "poolc_notebook": 134,
+   "poolc_w2hub": 133,
+   "poolc_notebook_s7": 133,
+   "dp": 141,
+   "initial": 133,
+   "rewrite": 133,
+   "lns": 131
+  },
+  "practice_0118": {
+   "poolc_notebook": 38,
+   "poolc_w2hub": 39,
+   "poolc_notebook_s7": 39,
+   "dp": 37,
+   "initial": 37,
+   "rewrite": 37,
+   "lns": 35
+  },
+  "practice_0119": {
+   "poolc_notebook": 270,
+   "poolc_w2hub": 276,
+   "poolc_notebook_s7": 282,
+   "dp": 324,
+   "initial": 270,
+   "rewrite": 270,
+   "lns": 270
+  },
+  "practice_0120": {
+   "poolc_notebook": 144,
+   "poolc_w2hub": 151,
+   "poolc_notebook_s7": 144,
+   "dp": 153,
+   "initial": 144,
+   "rewrite": 144,
+   "lns": 143
+  },
+  "practice_0121": {
+   "poolc_notebook": 303,
+   "poolc_w2hub": 303,
+   "poolc_notebook_s7": 299,
+   "dp": 355,
+   "initial": 299,
+   "rewrite": 299,
+   "lns": 299
+  },
+  "practice_0122": {
+   "poolc_notebook": 364,
+   "poolc_w2hub": 355,
+   "poolc_notebook_s7": 338,
+   "dp": 615,
+   "initial": 338,
+   "rewrite": 338,
+   "lns": 338
+  },
+  "practice_0123": {
+   "poolc_notebook": 2,
+   "poolc_w2hub": 2,
+   "poolc_notebook_s7": 2,
+   "dp": 2,
+   "initial": 2,
+   "rewrite": 2,
+   "lns": 2
+  },
+  "practice_0124": {
+   "poolc_notebook": 218,
+   "poolc_w2hub": 219,
+   "poolc_notebook_s7": 231,
+   "dp": 230,
+   "initial": 218,
+   "rewrite": 218,
+   "lns": 218
+  },
+  "practice_0125": {
+   "poolc_notebook": 3,
+   "poolc_w2hub": 3,
+   "poolc_notebook_s7": 3,
+   "dp": 3,
+   "initial": 3,
+   "rewrite": 3,
+   "lns": 3
+  },
+  "practice_0126": {
+   "poolc_notebook": 150,
+   "poolc_w2hub": 156,
+   "poolc_notebook_s7": 147,
+   "dp": 157,
+   "initial": 147,
+   "rewrite": 146,
+   "lns": 141
+  },
+  "practice_0127": {
+   "poolc_notebook": 179,
+   "poolc_w2hub": 175,
+   "poolc_notebook_s7": 178,
+   "dp": 192,
+   "initial": 175,
+   "rewrite": 175,
+   "lns": 174
+  },
+  "practice_0128": {
+   "poolc_notebook": 2,
+   "poolc_w2hub": 2,
+   "poolc_notebook_s7": 2,
+   "dp": 2,
+   "initial": 2,
+   "rewrite": 2,
+   "lns": 2
+  },
+  "practice_0129": {
+   "poolc_notebook": 115,
+   "poolc_w2hub": 114,
+   "poolc_notebook_s7": 112,
+   "dp": 116,
+   "initial": 112,
+   "rewrite": 112,
+   "lns": 108
+  },
+  "practice_0130": {
+   "poolc_notebook": 100,
+   "poolc_w2hub": 99,
+   "poolc_notebook_s7": 99,
+   "dp": 101,
+   "initial": 99,
+   "rewrite": 99,
+   "lns": 98
+  },
+  "practice_0131": {
+   "poolc_notebook": 213,
+   "poolc_w2hub": 216,
+   "poolc_notebook_s7": 207,
+   "dp": 233,
+   "initial": 207,
+   "rewrite": 206,
+   "lns": 205
+  },
+  "practice_0132": {
+   "poolc_notebook": 168,
+   "poolc_w2hub": 167,
+   "poolc_notebook_s7": 165,
+   "dp": 180,
+   "initial": 165,
+   "rewrite": 165,
+   "lns": 165
+  },
+  "practice_0133": {
+   "poolc_notebook": 164,
+   "poolc_w2hub": 169,
+   "poolc_notebook_s7": 170,
+   "dp": 183,
+   "initial": 164,
+   "rewrite": 164,
+   "lns": 159
+  },
+  "practice_0134": {
+   "poolc_notebook": 212,
+   "poolc_w2hub": 214,
+   "poolc_notebook_s7": 205,
+   "dp": 213,
+   "initial": 205,
+   "rewrite": 205,
+   "lns": 197
+  },
+  "practice_0135": {
+   "poolc_notebook": 395,
+   "poolc_w2hub": 418,
+   "poolc_notebook_s7": 395,
+   "dp": 654,
+   "initial": 395,
+   "rewrite": 395,
+   "lns": 395
+  },
+  "practice_0136": {
+   "poolc_notebook": 45,
+   "poolc_w2hub": 49,
+   "poolc_notebook_s7": 47,
+   "dp": 52,
+   "initial": 45,
+   "rewrite": 45,
+   "lns": 45
+  },
+  "practice_0137": {
+   "poolc_notebook": 92,
+   "poolc_w2hub": 93,
+   "poolc_notebook_s7": 92,
+   "dp": 99,
+   "initial": 92,
+   "rewrite": 92,
+   "lns": 91
+  },
+  "practice_0138": {
+   "poolc_notebook": 392,
+   "poolc_w2hub": 406,
+   "poolc_notebook_s7": 404,
+   "dp": 579,
+   "initial": 392,
+   "rewrite": 392,
+   "lns": 392
+  },
+  "practice_0139": {
+   "poolc_notebook": 196,
+   "poolc_w2hub": 201,
+   "poolc_notebook_s7": 196,
+   "dp": 242,
+   "initial": 196,
+   "rewrite": 195,
+   "lns": 193
+  },
+  "practice_0140": {
+   "poolc_notebook": 1,
+   "poolc_w2hub": 1,
+   "poolc_notebook_s7": 1,
+   "dp": 1,
+   "initial": 1,
+   "rewrite": 1,
+   "lns": 1
+  },
+  "practice_0141": {
+   "poolc_notebook": 150,
+   "poolc_w2hub": 152,
+   "poolc_notebook_s7": 149,
+   "dp": 150,
+   "initial": 149,
+   "rewrite": 149,
+   "lns": 148
+  },
+  "practice_0142": {
+   "poolc_notebook": 280,
+   "poolc_w2hub": 286,
+   "poolc_notebook_s7": 280,
+   "dp": 407,
+   "initial": 280,
+   "rewrite": 280,
+   "lns": 280
+  },
+  "practice_0143": {
+   "poolc_notebook": 151,
+   "poolc_w2hub": 156,
+   "poolc_notebook_s7": 152,
+   "dp": 151,
+   "initial": 151,
+   "rewrite": 149,
+   "lns": 146
+  },
+  "practice_0144": {
+   "poolc_notebook": 104,
+   "poolc_w2hub": 104,
+   "poolc_notebook_s7": 104,
+   "dp": 112,
+   "initial": 104,
+   "rewrite": 104,
+   "lns": 104
+  },
+  "practice_0145": {
+   "poolc_notebook": 192,
+   "poolc_w2hub": 196,
+   "poolc_notebook_s7": 189,
+   "dp": 229,
+   "initial": 189,
+   "rewrite": 185,
+   "lns": 180
+  },
+  "practice_0146": {
+   "poolc_notebook": 39,
+   "poolc_w2hub": 39,
+   "poolc_notebook_s7": 39,
+   "dp": 38,
+   "initial": 38,
+   "rewrite": 38,
+   "lns": 34
+  },
+  "practice_0147": {
+   "poolc_notebook": 174,
+   "poolc_w2hub": 177,
+   "poolc_notebook_s7": 175,
+   "dp": 184,
+   "initial": 174,
+   "rewrite": 174,
+   "lns": 172
+  },
+  "practice_0148": {
+   "poolc_notebook": 156,
+   "poolc_w2hub": 160,
+   "poolc_notebook_s7": 155,
+   "dp": 157,
+   "initial": 155,
+   "rewrite": 155,
+   "lns": 152
+  },
+  "practice_0149": {
+   "poolc_notebook": 177,
+   "poolc_w2hub": 190,
+   "poolc_notebook_s7": 179,
+   "dp": 183,
+   "initial": 177,
+   "rewrite": 177,
+   "lns": 176
+  },
+  "practice_0150": {
+   "poolc_notebook": 190,
+   "poolc_w2hub": 201,
+   "poolc_notebook_s7": 190,
+   "dp": 201,
+   "initial": 190,
+   "rewrite": 190,
+   "lns": 189
+  },
+  "practice_0151": {
+   "poolc_notebook": 379,
+   "poolc_w2hub": 357,
+   "poolc_notebook_s7": 370,
+   "dp": 676,
+   "initial": 357,
+   "rewrite": 357,
+   "lns": 357
+  },
+  "practice_0152": {
+   "poolc_notebook": 154,
+   "poolc_w2hub": 152,
+   "poolc_notebook_s7": 152,
+   "dp": 157,
+   "initial": 152,
+   "rewrite": 152,
+   "lns": 150
+  },
+  "practice_0153": {
+   "poolc_notebook": 142,
+   "poolc_w2hub": 144,
+   "poolc_notebook_s7": 136,
+   "dp": 155,
+   "initial": 136,
+   "rewrite": 134,
+   "lns": 131
+  },
+  "practice_0154": {
+   "poolc_notebook": 393,
+   "poolc_w2hub": 385,
+   "poolc_notebook_s7": 395,
+   "dp": 589,
+   "initial": 385,
+   "rewrite": 385,
+   "lns": 385
+  },
+  "practice_0155": {
+   "poolc_notebook": 147,
+   "poolc_w2hub": 146,
+   "poolc_notebook_s7": 144,
+   "dp": 152,
+   "initial": 144,
+   "rewrite": 144,
+   "lns": 144
+  },
+  "practice_0156": {
+   "poolc_notebook": 92,
+   "poolc_w2hub": 92,
+   "poolc_notebook_s7": 92,
+   "dp": 97,
+   "initial": 92,
+   "rewrite": 92,
+   "lns": 90
+  },
+  "practice_0157": {
+   "poolc_notebook": 130,
+   "poolc_w2hub": 134,
+   "poolc_notebook_s7": 128,
+   "dp": 140,
+   "initial": 128,
+   "rewrite": 127,
+   "lns": 122
+  },
+  "practice_0158": {
+   "poolc_notebook": 221,
+   "poolc_w2hub": 230,
+   "poolc_notebook_s7": 228,
+   "dp": 254,
+   "initial": 221,
+   "rewrite": 221,
+   "lns": 208
+  },
+  "practice_0159": {
+   "poolc_notebook": 29,
+   "poolc_w2hub": 29,
+   "poolc_notebook_s7": 28,
+   "dp": 30,
+   "initial": 28,
+   "rewrite": 28,
+   "lns": 27
+  },
+  "practice_0160": {
+   "poolc_notebook": 167,
+   "poolc_w2hub": 170,
+   "poolc_notebook_s7": 170,
+   "dp": 212,
+   "initial": 167,
+   "rewrite": 167,
+   "lns": 167
+  },
+  "practice_0161": {
+   "poolc_notebook": 286,
+   "poolc_w2hub": 278,
+   "poolc_notebook_s7": 282,
+   "dp": 356,
+   "initial": 278,
+   "rewrite": 278,
+   "lns": 278
+  },
+  "practice_0162": {
+   "poolc_notebook": 296,
+   "poolc_w2hub": 292,
+   "poolc_notebook_s7": 305,
+   "dp": 371,
+   "initial": 292,
+   "rewrite": 292,
+   "lns": 292
+  },
+  "practice_0163": {
+   "poolc_notebook": 260,
+   "poolc_w2hub": 268,
+   "poolc_notebook_s7": 272,
+   "dp": 383,
+   "initial": 260,
+   "rewrite": 260,
+   "lns": 260
+  },
+  "practice_0164": {
+   "poolc_notebook": 258,
+   "poolc_w2hub": 257,
+   "poolc_notebook_s7": 265,
+   "dp": 305,
+   "initial": 257,
+   "rewrite": 257,
+   "lns": 257
+  },
+  "practice_0165": {
+   "poolc_notebook": 217,
+   "poolc_w2hub": 228,
+   "poolc_notebook_s7": 227,
+   "dp": 260,
+   "initial": 217,
+   "rewrite": 217,
+   "lns": 217
+  },
+  "practice_0166": {
+   "poolc_notebook": 39,
+   "poolc_w2hub": 43,
+   "poolc_notebook_s7": 40,
+   "dp": 41,
+   "initial": 39,
+   "rewrite": 39,
+   "lns": 38
+  },
+  "practice_0167": {
+   "poolc_notebook": 320,
+   "poolc_w2hub": 329,
+   "poolc_notebook_s7": 326,
+   "dp": 372,
+   "initial": 320,
+   "rewrite": 320,
+   "lns": 320
+  },
+  "practice_0168": {
+   "poolc_notebook": 111,
+   "poolc_w2hub": 109,
+   "poolc_notebook_s7": 114,
+   "dp": 120,
+   "initial": 109,
+   "rewrite": 108,
+   "lns": 108
+  },
+  "practice_0169": {
+   "poolc_notebook": 3,
+   "poolc_w2hub": 3,
+   "poolc_notebook_s7": 3,
+   "dp": 3,
+   "initial": 3,
+   "rewrite": 3,
+   "lns": 3
+  },
+  "practice_0170": {
+   "poolc_notebook": 25,
+   "poolc_w2hub": 26,
+   "poolc_notebook_s7": 25,
+   "dp": 27,
+   "initial": 25,
+   "rewrite": 25,
+   "lns": 25
+  },
+  "practice_0171": {
+   "poolc_notebook": 306,
+   "poolc_w2hub": 304,
+   "poolc_notebook_s7": 291,
+   "dp": 368,
+   "initial": 291,
+   "rewrite": 290,
+   "lns": 290
+  },
+  "practice_0172": {
+   "poolc_notebook": 2,
+   "poolc_w2hub": 2,
+   "poolc_notebook_s7": 2,
+   "dp": 2,
+   "initial": 2,
+   "rewrite": 2,
+   "lns": 2
+  },
+  "practice_0173": {
+   "poolc_notebook": 145,
+   "poolc_w2hub": 146,
+   "poolc_notebook_s7": 144,
+   "dp": 150,
+   "initial": 144,
+   "rewrite": 144,
+   "lns": 138
+  },
+  "practice_0174": {
+   "poolc_notebook": 2,
+   "poolc_w2hub": 2,
+   "poolc_notebook_s7": 2,
+   "dp": 2,
+   "initial": 2,
+   "rewrite": 2,
+   "lns": 2
+  },
+  "practice_0175": {
+   "poolc_notebook": 4,
+   "poolc_w2hub": 4,
+   "poolc_notebook_s7": 4,
+   "dp": 5,
+   "initial": 4,
+   "rewrite": 4,
+   "lns": 4
+  },
+  "practice_0176": {
+   "poolc_notebook": 369,
+   "poolc_w2hub": 372,
+   "poolc_notebook_s7": 352,
+   "dp": 555,
+   "initial": 352,
+   "rewrite": 352,
+   "lns": 352
+  },
+  "practice_0177": {
+   "poolc_notebook": 164,
+   "poolc_w2hub": 166,
+   "poolc_notebook_s7": 168,
+   "dp": 168,
+   "initial": 164,
+   "rewrite": 164,
+   "lns": 163
+  },
+  "practice_0178": {
+   "poolc_notebook": 83,
+   "poolc_w2hub": 84,
+   "poolc_notebook_s7": 83,
+   "dp": 85,
+   "initial": 83,
+   "rewrite": 83,
+   "lns": 82
+  },
+  "practice_0179": {
+   "poolc_notebook": 367,
+   "poolc_w2hub": 389,
+   "poolc_notebook_s7": 401,
+   "dp": 701,
+   "initial": 367,
+   "rewrite": 367,
+   "lns": 367
+  },
+  "practice_0180": {
+   "poolc_notebook": 137,
+   "poolc_w2hub": 134,
+   "poolc_notebook_s7": 138,
+   "dp": 139,
+   "initial": 134,
+   "rewrite": 134,
+   "lns": 132
+  },
+  "practice_0181": {
+   "poolc_notebook": 302,
+   "poolc_w2hub": 299,
+   "poolc_notebook_s7": 294,
+   "dp": 431,
+   "initial": 294,
+   "rewrite": 294,
+   "lns": 294
+  },
+  "practice_0182": {
+   "poolc_notebook": 215,
+   "poolc_w2hub": 210,
+   "poolc_notebook_s7": 219,
+   "dp": 248,
+   "initial": 210,
+   "rewrite": 210,
+   "lns": 197
+  },
+  "practice_0183": {
+   "poolc_notebook": 295,
+   "poolc_w2hub": 288,
+   "poolc_notebook_s7": 312,
+   "dp": 345,
+   "initial": 288,
+   "rewrite": 288,
+   "lns": 288
+  },
+  "practice_0184": {
+   "poolc_notebook": 263,
+   "poolc_w2hub": 254,
+   "poolc_notebook_s7": 259,
+   "dp": 306,
+   "initial": 254,
+   "rewrite": 254,
+   "lns": 254
+  },
+  "practice_0185": {
+   "poolc_notebook": 159,
+   "poolc_w2hub": 167,
+   "poolc_notebook_s7": 162,
+   "dp": 159,
+   "initial": 159,
+   "rewrite": 158,
+   "lns": 157
+  },
+  "practice_0186": {
+   "poolc_notebook": 109,
+   "poolc_w2hub": 112,
+   "poolc_notebook_s7": 108,
+   "dp": 111,
+   "initial": 108,
+   "rewrite": 108,
+   "lns": 108
+  },
+  "practice_0187": {
+   "poolc_notebook": 201,
+   "poolc_w2hub": 213,
+   "poolc_notebook_s7": 206,
+   "dp": 234,
+   "initial": 201,
+   "rewrite": 201,
+   "lns": 197
+  },
+  "practice_0188": {
+   "poolc_notebook": 219,
+   "poolc_w2hub": 219,
+   "poolc_notebook_s7": 224,
+   "dp": 244,
+   "initial": 219,
+   "rewrite": 212,
+   "lns": 212
+  },
+  "practice_0189": {
+   "poolc_notebook": 168,
+   "poolc_w2hub": 176,
+   "poolc_notebook_s7": 174,
+   "dp": 166,
+   "initial": 166,
+   "rewrite": 166,
+   "lns": 165
+  },
+  "practice_0190": {
+   "poolc_notebook": 330,
+   "poolc_w2hub": 331,
+   "poolc_notebook_s7": 331,
+   "dp": 377,
+   "initial": 330,
+   "rewrite": 330,
+   "lns": 330
+  },
+  "practice_0191": {
+   "poolc_notebook": 357,
+   "poolc_w2hub": 347,
+   "poolc_notebook_s7": 353,
+   "dp": 496,
+   "initial": 347,
+   "rewrite": 347,
+   "lns": 347
+  },
+  "practice_0192": {
+   "poolc_notebook": 107,
+   "poolc_w2hub": 109,
+   "poolc_notebook_s7": 110,
+   "dp": 111,
+   "initial": 107,
+   "rewrite": 107,
+   "lns": 105
+  },
+  "practice_0193": {
+   "poolc_notebook": 120,
+   "poolc_w2hub": 126,
+   "poolc_notebook_s7": 123,
+   "dp": 125,
+   "initial": 120,
+   "rewrite": 120,
+   "lns": 119
+  },
+  "practice_0194": {
+   "poolc_notebook": 236,
+   "poolc_w2hub": 229,
+   "poolc_notebook_s7": 251,
+   "dp": 311,
+   "initial": 229,
+   "rewrite": 227,
+   "lns": 226
+  },
+  "practice_0195": {
+   "poolc_notebook": 291,
+   "poolc_w2hub": 276,
+   "poolc_notebook_s7": 273,
+   "dp": 324,
+   "initial": 273,
+   "rewrite": 273,
+   "lns": 273
+  },
+  "practice_0196": {
+   "poolc_notebook": 130,
+   "poolc_w2hub": 132,
+   "poolc_notebook_s7": 130,
+   "dp": 129,
+   "initial": 129,
+   "rewrite": 128,
+   "lns": 119
+  },
+  "practice_0197": {
+   "poolc_notebook": 191,
+   "poolc_w2hub": 193,
+   "poolc_notebook_s7": 189,
+   "dp": 191,
+   "initial": 189,
+   "rewrite": 189,
+   "lns": 189
+  },
+  "practice_0198": {
+   "poolc_notebook": 37,
+   "poolc_w2hub": 37,
+   "poolc_notebook_s7": 36,
+   "dp": 38,
+   "initial": 36,
+   "rewrite": 36,
+   "lns": 34
+  },
+  "practice_0199": {
+   "poolc_notebook": 314,
+   "poolc_w2hub": 322,
+   "poolc_notebook_s7": 319,
+   "dp": 468,
+   "initial": 314,
+   "rewrite": 314,
+   "lns": 314
+  },
+  "practice_0200": {
+   "poolc_notebook": 128,
+   "poolc_w2hub": 128,
+   "poolc_notebook_s7": 126,
+   "dp": 131,
+   "initial": 126,
+   "rewrite": 125,
+   "lns": 121
+  }
+ }
+}
